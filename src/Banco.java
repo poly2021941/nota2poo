@@ -24,4 +24,17 @@ public class Banco {
         }
         return null;
     }
+    //buscar conta
+    public Conta buscarConta(int numero, int agencia){
+        for(int i = 0; i < Contas.size(); i++){
+          Conta c = Contas.get(i);
+
+          if(c.getNumero() == numero && c.getAgencia() == agencia){
+              return c;
+          }
+        }
+        return null;
+    }
+
+
 }
